@@ -1,16 +1,18 @@
-## Hi there 👋
+# Adarsh Shrivastava
+Software Developer Aspirant | Open Source | Developer Tools
 
-<!--
-**laladarshshrivastava-stack/laladarshshrivastava-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Engineering student focused on software development, problem-solving and building practical developer tools.
+
+### Featured project
+
+[PairTrail](https://github.com/laladarshshrivastava-stack/PairTrail) — Open-source Git history analysis and intelligent file review suggestions.
+
+---
+
+### Technical skills
+
+`C++` `JavaScript` `React` `Node.js` `MongoDB` `Git` `HTML` `CSS` `DSA`
